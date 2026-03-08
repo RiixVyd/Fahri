@@ -1,0 +1,5 @@
+{
+  "name": "Fahri AI",
+  "description": "A futuristic, high-performance AI chatbot with cosmic glassmorphism UI and advanced Gemini integration.",
+  "requestFramePermissions": ["microphone"]
+}
